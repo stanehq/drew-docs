@@ -6,7 +6,7 @@ order: 70
 
 # Pricing
 
-Drew is a premium bot with a **5-day free trial**.
+Drew is a premium bot with a **15-day free trial**.
 
 | Plan | Monthly | Yearly |
 |---|---|---|
@@ -17,7 +17,7 @@ Drew is a premium bot with a **5-day free trial**.
 
 ## Free trial
 
-- New users get 5 days of Premium for free.
+- New users get 15 days of Premium for free.
 - A payment method is needed to start the trial.
 - Cancel before it ends and you pay nothing.
 
