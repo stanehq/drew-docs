@@ -3,12 +3,15 @@ name: Documentation CI
 on:
   pull_request:
     branches: [main, dev]
+  push:
+    branches: [main, dev]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: docs-ci-${{ github.ref }}
+  group: docs-ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
